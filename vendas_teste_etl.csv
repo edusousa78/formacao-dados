@@ -1,0 +1,10 @@
+id_venda;loja;produto;categoria;quantidade;preco_unitario
+1;Alphaville;Notebook;Informatica;2;3500.0
+2;Barueri;Monitor;Informatica;3;900.0
+3;Osasco;Teclado;Acessorios;5;150.0
+4;Barueri;Mouse;Acessorios;dois;80.0
+5;Osasco;Headset;Acessorios;3;
+6;Alphaville;Webcam;Informatica;1;abc
+7;Barueri;Mouse;Acessorios;-2;80.0
+8;Osasco;Headset;Acessorios;3;0.0
+9;Alphaville;;Informatica;0;250.0

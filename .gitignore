@@ -1,0 +1,27 @@
+# Cache e arquivos compilados do Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Logs operacionais
+*.log
+
+# Configurações sensíveis
+.env
+.env.*
+!.env.example
+
+# Arquivos gerados pelos pipelines ETL
+vendas_validas.csv
+vendas_rejeitadas.csv
+etl_vendas_*.csv
+pipeline_validas.csv
+pipeline_rejeitadas.csv
+
+# Arquivos temporários do sistema operacional
+Thumbs.db
+.DS_Store
